@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saihajdeep Singh — Full-Stack &amp; Real-Time Systems Developer</title>
+<meta name="description" content="Portfolio of Saihajdeep Singh — full-stack developer building real-time web and mobile systems with React, Node.js, Socket.io, and REST APIs.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__brand">
+      <span class="nav__prompt">saihajdeep<span class="nav__at">@</span>dev<span class="nav__colon">:~$</span></span>
+      <span class="nav__cursor" aria-hidden="true"></span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about"><span class="nav__idx">01</span>about</a>
+      <a href="#projects"><span class="nav__idx">02</span>projects</a>
+      <a href="#skills"><span class="nav__idx">03</span>stack</a>
+      <a href="#activity"><span class="nav__idx">04</span>activity</a>
+      <a href="#contact"><span class="nav__idx">05</span>contact</a>
+    </nav>
+
+    <a class="nav__cta" href="assets/Saihajdeep-Singh-Resume.pdf" download>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+      Resume
+    </a>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="statusbar">
+    <div class="statusbar__inner">
+      <span class="statusbar__item"><i class="dot dot--live" aria-hidden="true"></i>3 systems deployed</span>
+      <span class="statusbar__sep">/</span>
+      <span class="statusbar__item">uptime <b id="uptime">00:00:00</b></span>
+      <span class="statusbar__sep">/</span>
+      <span class="statusbar__item" id="localTime">--:--:-- IST</span>
+      <span class="statusbar__sep">/</span>
+      <span class="statusbar__item">Panchkula, IN</span>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<main id="top">
+<section class="hero">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <p class="hero__boot" id="bootLine"></p>
+
+    <h1 class="hero__name">
+      Saihajdeep<br>
+      <span class="hero__name-accent">Singh</span>
+    </h1>
+
+    <p class="hero__role">
+      <span class="hero__role-static">Building</span>
+      <span class="hero__role-typed" id="typedRole"></span><span class="hero__role-cursor">_</span>
+    </p>
+
+    <p class="hero__bio">
+      CS Engineering student at Chitkara University who ships full-stack web apps,
+      mobile apps, and the real-time plumbing underneath them — sockets that stay open,
+      APIs that respond on time, and dashboards that don't lie about what's happening right now.
+    </p>
+
+    <div class="hero__actions">
+      <a href="#projects" class="btn btn--primary">
+        View projects
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+      </a>
+      <a href="mailto:saihajdeep013@gmail.com" class="btn btn--ghost">Get in touch</a>
+    </div>
+
+    <div class="hero__meta">
+      <a href="https://github.com/SaihajdeepSingh" target="_blank" rel="noopener" class="hero__meta-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.87 10.94c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.6.24 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        github/SaihajdeepSingh
+      </a>
+      <a href="https://linkedin.com/in/saihajdeep-singh-sd013" target="_blank" rel="noopener" class="hero__meta-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+        in/saihajdeep-singh-sd013
+      </a>
+    </div>
+  </div>
+
+  <button class="hero__scroll" id="scrollHint" aria-label="Scroll to about section">
+    <span>scroll</span>
+    <svg width="14" height="20" viewBox="0 0 14 20"><rect x="1" y="1" width="12" height="18" rx="6" stroke="currentColor" stroke-width="1.5" fill="none"/><circle class="hero__scroll-dot" cx="7" cy="6" r="2" fill="currentColor"/></svg>
+  </button>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="section__inner">
+    <p class="eyebrow">01 / about</p>
+    <h2 class="section__title">A backend-leaning full-stack developer<br class="lg-only"> who likes things that update live.</h2>
+
+    <div class="about__grid">
+      <div class="about__copy">
+        <p>
+          I'm a Computer Science Engineering student at <strong>Chitkara University</strong> (2024–2028),
+          based out of Panchkula, India. Most of what I build ends up touching the same problem from a
+          different angle: how do you keep a client and a server honestly in sync — a chat message, a bus's
+          GPS ping, a stock price — without the interface lying about it for even a second.
+        </p>
+        <p>
+          That's pulled me toward the MERN stack, WebSockets, and REST API design, but also toward the
+          less glamorous half of shipping software: fixing CORS on a preview deploy, pinning a Prisma
+          version that broke on upgrade, or tracking down why a Zustand selector was re-rendering a screen
+          in a loop. I'd rather understand why something broke than just patch around it.
+        </p>
+        <p>
+          Outside of coursework, I organise events and run the Valorant lineup for Chitkara's gaming club,
+          DGIT — which mostly means the same project-coordination instincts, pointed at a LAN instead of a repo.
+        </p>
+      </div>
+
+      <div class="about__side">
+        <div class="edu-card">
+          <p class="edu-card__eyebrow">education</p>
+          <div class="edu-item">
+            <div class="edu-item__top">
+              <span class="edu-item__school">Chitkara University</span>
+              <span class="edu-item__year">2024 — 2028</span>
+            </div>
+            <p class="edu-item__degree">B.E., Computer Science Engineering</p>
+          </div>
+          <div class="edu-item">
+            <div class="edu-item__top">
+              <span class="edu-item__school">Army Public School, Chandimandir</span>
+              <span class="edu-item__year">2022 — 2024</span>
+            </div>
+            <p class="edu-item__degree">CBSE — Senior &amp; Secondary Schooling</p>
+          </div>
+        </div>
+
+        <div class="focus-card">
+          <p class="edu-card__eyebrow">areas of interest</p>
+          <ul class="focus-list">
+            <li>Backend Development</li>
+            <li>Full-Stack Web Development</li>
+            <li>Real-Time Applications</li>
+            <li>Distributed Systems</li>
+            <li>System Design</li>
+            <li>Artificial Intelligence</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section section--alt" id="projects">
+  <div class="section__inner">
+    <p class="eyebrow">02 / projects</p>
+    <h2 class="section__title">Things I've shipped and kept running.</h2>
+    <p class="section__lede">Three services, three different sync problems — market data, human conversation, and a moving bus.</p>
+
+    <div class="services">
+
+      <!-- Stocksy -->
+      <article class="service">
+        <div class="service__head">
+          <div class="service__id">
+            <i class="dot dot--live"></i>
+            <span class="service__status">LIVE</span>
+          </div>
+          <span class="service__protocol">REST · WebSocket</span>
+        </div>
+
+        <h3 class="service__name">Stocksy</h3>
+        <p class="service__tagline">AI-assisted stock trading simulator</p>
+
+        <p class="service__desc">
+          A full-stack market simulator with a Next.js/React frontend and a FastAPI backend.
+          Real-time prices, market trends, and financial news are pulled from the Finnhub API and
+          plotted with interactive Chart.js charts alongside portfolio and order management.
+        </p>
+
+        <ul class="service__notes">
+          <li>Auth flow with dark/light theming, a live password-strength meter, and Framer Motion transitions</li>
+          <li>Stale-while-revalidate cache layer (<code>useDataCache</code>) shared across trade, news, AI, and portfolio views</li>
+          <li>Replaced <code>yfinance</code> with a direct Yahoo Finance client in the AI service after rate-limit issues</li>
+        </ul>
+
+        <div class="service__stack">
+          <span>MongoDB</span><span>Express.js</span><span>React</span><span>Node.js</span><span>FastAPI</span><span>Finnhub API</span><span>Chart.js</span>
+        </div>
+      </article>
+
+      <!-- Chat App -->
+      <article class="service">
+        <div class="service__head">
+          <div class="service__id">
+            <i class="dot dot--live"></i>
+            <span class="service__status">LIVE</span>
+          </div>
+          <span class="service__protocol">Socket.io</span>
+        </div>
+
+        <h3 class="service__name">Real-Time Chat</h3>
+        <p class="service__tagline">Instant messaging platform, WhatsApp as the bar to clear</p>
+
+        <p class="service__desc">
+          A full-stack messaging app with Socket.io at the core — messages, presence, and reactions
+          all sync across connected clients with no page refresh, over a Node.js/Express backend.
+        </p>
+
+        <ul class="service__notes">
+          <li>Typing indicators, double-tick seen receipts, and hover-to-react emoji reactions</li>
+          <li>Cursor-aware emoji picker and full voice-message recording &amp; playback</li>
+          <li>Group chats with admin management; media handled through Cloudinary</li>
+        </ul>
+
+        <div class="service__stack">
+          <span>Node.js</span><span>Express.js</span><span>Socket.io</span><span>MongoDB</span><span>React</span>
+        </div>
+      </article>
+
+      <!-- BusTrack -->
+      <article class="service">
+        <div class="service__head">
+          <div class="service__id">
+            <i class="dot dot--live"></i>
+            <span class="service__status">LIVE</span>
+          </div>
+          <span class="service__protocol">REST · GPS</span>
+        </div>
+
+        <h3 class="service__name">Chitkara Bus Track</h3>
+        <p class="service__tagline">Real-time campus bus tracking</p>
+
+        <p class="service__desc">
+          A GPS-based tracking platform for campus transport. A driver-facing mobile app streams
+          location updates that render as live routes and bus positions on a Leaflet.js map for
+          students and administrators.
+        </p>
+
+        <ul class="service__notes">
+          <li>JWT-authenticated portal with Tailwind CSS custom design tokens</li>
+          <li>Live bus details, current location, and route information in one dashboard</li>
+          <li>Built for and used by Chitkara University's actual campus transport</li>
+        </ul>
+
+        <div class="service__stack">
+          <span>Node.js</span><span>Express.js</span><span>Leaflet.js</span><span>REST APIs</span><span>GPS</span>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="services__more">
+      More on <a href="https://github.com/SaihajdeepSingh" target="_blank" rel="noopener">github.com/SaihajdeepSingh</a> —
+      not everything makes the front page.
+    </p>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="section" id="skills">
+  <div class="section__inner">
+    <p class="eyebrow">03 / stack</p>
+    <h2 class="section__title">What's installed.</h2>
+
+    <div class="manifest">
+      <div class="manifest__bar">
+        <span class="manifest__dot manifest__dot--r"></span>
+        <span class="manifest__dot manifest__dot--y"></span>
+        <span class="manifest__dot manifest__dot--g"></span>
+        <span class="manifest__filename">stack.json</span>
+      </div>
+      <div class="manifest__body">
+        <pre class="manifest__code"><code><span class="tok-brace">{</span>
+  <span class="tok-key">"languages"</span>: [<span class="tok-str">"Java"</span>, <span class="tok-str">"Python"</span>, <span class="tok-str">"JavaScript"</span>, <span class="tok-str">"C"</span>, <span class="tok-str">"C++"</span>, <span class="tok-str">"HTML5"</span>, <span class="tok-str">"CSS3"</span>],
+
+  <span class="tok-key">"frameworks"</span>: [<span class="tok-str">"Node.js"</span>, <span class="tok-str">"Express.js"</span>, <span class="tok-str">"React.js"</span>, <span class="tok-str">"Socket.io"</span>, <span class="tok-str">"Leaflet.js"</span>, <span class="tok-str">"Chart.js"</span>, <span class="tok-str">"REST APIs"</span>],
+
+  <span class="tok-key">"data"</span>: [<span class="tok-str">"MongoDB"</span>, <span class="tok-str">"Firebase Firestore"</span>, <span class="tok-str">"Neon PostgreSQL"</span>, <span class="tok-str">"MySQL"</span>],
+
+  <span class="tok-key">"tooling"</span>: [<span class="tok-str">"Git"</span>, <span class="tok-str">"GitHub"</span>, <span class="tok-str">"VS Code"</span>, <span class="tok-str">"IntelliJ IDEA"</span>, <span class="tok-str">"Eclipse"</span>, <span class="tok-str">"Postman"</span>, <span class="tok-str">"Render"</span>, <span class="tok-str">"Vercel"</span>],
+
+  <span class="tok-key">"foundations"</span>: [<span class="tok-str">"Data Structures & Algorithms"</span>, <span class="tok-str">"OOP"</span>, <span class="tok-str">"DBMS"</span>, <span class="tok-str">"Computer Networks"</span>, <span class="tok-str">"Operating Systems"</span>, <span class="tok-str">"WebSockets"</span>]
+<span class="tok-brace">}</span></code></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ACTIVITY ================= -->
+<section class="section section--alt" id="activity">
+  <div class="section__inner">
+    <p class="eyebrow">04 / activity</p>
+    <h2 class="section__title">Outside the codebase.</h2>
+
+    <div class="activity__grid">
+      <div class="activity__card">
+        <p class="activity__role-tag">Position of Responsibility</p>
+        <h3 class="activity__title">Event Organiser &amp; Valorant Lineup Lead</h3>
+        <p class="activity__org">DGIT — Chitkara's Gaming Club · 2025 — 2027</p>
+        <p class="activity__desc">
+          Run logistics for club events and manage the competitive Valorant roster — scheduling,
+          coordination, and the occasional last-minute substitution.
+        </p>
+      </div>
+
+      <div class="activity__card">
+        <p class="activity__role-tag">Highlights</p>
+        <h3 class="activity__title">What the projects add up to</h3>
+        <ul class="activity__list">
+          <li>Shipped full-stack apps on the MERN stack with REST APIs and real-time communication layers</li>
+          <li>Built systems integrating live market data, GPS streams, WebSockets, and cloud databases</li>
+          <li>Comfortable owning a feature end-to-end — schema, API, socket layer, and the UI on top of it</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact" id="contact">
+  <div class="section__inner">
+    <p class="eyebrow">05 / contact</p>
+    <h2 class="section__title contact__title">Open a connection.</h2>
+    <p class="section__lede">Internships, collaborations, or just talking system design over email — I reply from Panchkula, IN, usually within a day.</p>
+
+    <div class="contact__links">
+      <a href="mailto:saihajdeep013@gmail.com" class="contact__link">
+        <span class="contact__link-label">email</span>
+        <span class="contact__link-value">saihajdeep013@gmail.com</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+      </a>
+      <a href="https://github.com/SaihajdeepSingh" target="_blank" rel="noopener" class="contact__link">
+        <span class="contact__link-label">github</span>
+        <span class="contact__link-value">SaihajdeepSingh</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+      </a>
+      <a href="https://linkedin.com/in/saihajdeep-singh-sd013" target="_blank" rel="noopener" class="contact__link">
+        <span class="contact__link-label">linkedin</span>
+        <span class="contact__link-value">saihajdeep-singh-sd013</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <span>© <span id="year"></span> Saihajdeep Singh</span>
+    <span class="footer__status"><i class="dot dot--live"></i>all systems operational</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
